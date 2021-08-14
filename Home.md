@@ -5,6 +5,7 @@
 ## 整体架构
 * [单机架构](https://github.com/vectordb-io/vectordb/wiki/%E5%8D%95%E6%9C%BA%E6%9E%B6%E6%9E%84)
 * [集群架构](https://github.com/vectordb-io/vectordb/wiki/%E9%9B%86%E7%BE%A4%E6%9E%B6%E6%9E%84)
+* [类图](https://github.com/vectordb-io/vectordb/wiki/%E7%B1%BB%E5%9B%BE)
 
 ## 分布式
 * [元信息](https://github.com/vectordb-io/vectordb/wiki/%E5%85%83%E4%BF%A1%E6%81%AF)
