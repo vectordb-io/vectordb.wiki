@@ -7,7 +7,7 @@
 * [集群架构](https://github.com/vectordb-io/vectordb/wiki/%E9%9B%86%E7%BE%A4%E6%9E%B6%E6%9E%84)
 
 ## 分布式
-* 元信息
+* [元信息](https://github.com/vectordb-io/vectordb/wiki/%E5%85%83%E4%BF%A1%E6%81%AF)
 * 分片
 * 负载均衡
 * 数据恢复
