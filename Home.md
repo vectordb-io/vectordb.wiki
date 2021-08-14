@@ -3,7 +3,7 @@
 * [概述](https://github.com/vectordb-io/vectordb/wiki/%E6%A6%82%E8%BF%B0)
 
 ## 整体架构
-* 单机架构
+* [单机架构](https://github.com/vectordb-io/vectordb/wiki/%E5%8D%95%E6%9C%BA%E6%9E%B6%E6%9E%84)
 * 分布式架构
 
 ## 分布式
