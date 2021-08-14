@@ -1,6 +1,6 @@
 
 ## 概述
-* 概述
+* [概述](https://github.com/vectordb-io/vectordb/wiki/%E6%A6%82%E8%BF%B0)
 
 ## 整体架构
 * 单机架构
