@@ -1,0 +1,60 @@
+# <center>VectorDB 设计与实现</center>
+
+<br>
+## 概述
+* 概述
+
+<br>
+## 整体架构
+* 单机架构
+* 分布式架构
+
+<br>
+## 分布式
+* 元信息
+* 分片
+* 负载均衡
+* 数据恢复
+
+<br>
+## 引擎
+* 引擎结构
+* 插件式索引
+* 无感索引
+* annoy索引源码分析
+
+<br>
+## 接口
+* 接口形式
+* 表操作类
+    * 建表 create table
+    * 删表 drop table
+* 索引操作类
+    * 建立索引 build index
+    * 删除索引
+        * drop index
+        * leave index
+* 数据操作类
+    * 插入向量 put
+    * 查询向量 get
+    * 删除向量 del
+    * 相似度检索 getknn
+    * 获取key列表 keys
+    * 计算向量之间的距离
+        * distance key
+        * distance vector
+* 其他
+    * help
+    * ping
+    * info
+    * desc
+    * show tables
+    * version
+    * exit
+    * quit
+
+<br>
+## SDK Demo
+* C++
+* Java
+* Python
