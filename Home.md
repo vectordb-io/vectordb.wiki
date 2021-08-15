@@ -22,27 +22,27 @@
 ## 接口
 * [接口形式](https://github.com/vectordb-io/vectordb/wiki/%E6%8E%A5%E5%8F%A3%E5%BD%A2%E5%BC%8F)
 * 表操作类
-    * 建表 create table
-    * 删表 drop table
+    * 建表 [create_table](https://github.com/vectordb-io/vectordb/wiki/create_table)
+    * 删表 [drop_table](https://github.com/vectordb-io/vectordb/wiki/drop_table)
 * 索引操作类
-    * 建立索引 build index
-    * 删除索引
-        * drop index
-        * leave index
+    * 建立索引 [build_index](https://github.com/vectordb-io/vectordb/wiki/build_index)
+    * 删除索引 
+        * [drop_index](https://github.com/vectordb-io/vectordb/wiki/drop_index)
+        * [leave_index](https://github.com/vectordb-io/vectordb/wiki/leave_index)
 * 数据操作类
     * 插入向量 put
-    * 查询向量 get
+    * 查询向量 [get_vector](https://github.com/vectordb-io/vectordb/wiki/get_vector)
     * 删除向量 del
-    * 相似度检索 getknn
-    * 获取key列表 keys
+    * 相似度检索 [get_knn](https://github.com/vectordb-io/vectordb/wiki/getknn)
+    * 获取key列表 [keys](https://github.com/vectordb-io/vectordb/wiki/keys)
     * 计算向量之间的距离
-        * distance key
-        * distance vector
+        * [distance_key](https://github.com/vectordb-io/vectordb/wiki/distance_key)
+        * [distance_vector](https://github.com/vectordb-io/vectordb/wiki/distance_vector)
 * 其他
-    * help
-    * ping
-    * info
-    * desc
+    * [help](https://github.com/vectordb-io/vectordb/wiki/help)
+    * [ping](https://github.com/vectordb-io/vectordb/wiki/ping)
+    * [info](https://github.com/vectordb-io/vectordb/wiki/info)
+    * [desc](https://github.com/vectordb-io/vectordb/wiki/describe)
     * show tables
     * version
     * exit
