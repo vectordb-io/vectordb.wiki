@@ -2,6 +2,14 @@
 * proto 文件
 
 ```
+message KNNGraphParam {
+  int32 k = 1;
+}
+
+message AnnoyParam {
+  int32 tree_num = 1;
+}
+
 message BuildIndexRequest {
   string table_name = 1;
   string index_type = 2;
