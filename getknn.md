@@ -1,4 +1,3 @@
-# <center>getknn</center>
 
 * proto 文件
 
