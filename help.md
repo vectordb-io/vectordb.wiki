@@ -1,4 +1,3 @@
-# <center>help</center>
 
 * 控制台命令演示
 
