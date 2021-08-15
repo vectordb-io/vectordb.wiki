@@ -49,6 +49,6 @@
     * quit
 
 ## SDK Demo
-* [C++](https://github.com/vectordb-io/vectordb/wiki/CPP--Develop-Demo)
+* [C++](https://github.com/vectordb-io/vectordb/wiki/CPP-Develop-Demo)
 * Java
 * Python
