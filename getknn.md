@@ -24,7 +24,7 @@ message GetKNNReply {
 }
 ```
 
-* 控制台命令演示
+* 控制台命令演示，默认使用最新的一个索引，进行KNN检索
 
 ```
 (vector-cli) 127.0.0.1:38000> getknn {"table_name":"test_table_dim10", "key":"key0_test", "limit":20}
@@ -176,7 +176,7 @@ message GetKNNReply {
 }
 ```
 
-* 控制台命令演示
+* 控制台命令演示，指定一个索引，进行KNN检索
 
 ```
 (vector-cli) 127.0.0.1:38000> getknn {"table_name":"test_table_dim10", "key":"key0_test", "limit":20, "index_name":"test_table_dim10#annoy#1628985904"}
