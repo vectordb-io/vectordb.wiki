@@ -22,7 +22,7 @@
 ## 接口
 * [接口形式](https://github.com/vectordb-io/vectordb/wiki/%E6%8E%A5%E5%8F%A3%E5%BD%A2%E5%BC%8F)
 * 表操作类
-    * 建表 [create_table](https://github.com/vectordb-io/vectordb/wiki/create_table)
+    * [建表 create table](https://github.com/vectordb-io/vectordb/wiki/create_table)
     * 删表 [drop_table](https://github.com/vectordb-io/vectordb/wiki/drop_table)
 * 索引操作类
     * 建立索引 [build_index](https://github.com/vectordb-io/vectordb/wiki/build_index)
