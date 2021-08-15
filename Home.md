@@ -30,7 +30,7 @@
         * [drop_index](https://github.com/vectordb-io/vectordb/wiki/drop_index)
         * [leave_index](https://github.com/vectordb-io/vectordb/wiki/leave_index)
 * 数据操作类
-    * 插入向量 put
+    * 插入向量 [put_vector](https://github.com/vectordb-io/vectordb/wiki/put_vector)
     * 查询向量 [get_vector](https://github.com/vectordb-io/vectordb/wiki/get_vector)
     * 删除向量 del
     * 相似度检索 [get_knn](https://github.com/vectordb-io/vectordb/wiki/getknn)
@@ -43,7 +43,7 @@
     * [ping](https://github.com/vectordb-io/vectordb/wiki/ping)
     * [info](https://github.com/vectordb-io/vectordb/wiki/info)
     * [desc](https://github.com/vectordb-io/vectordb/wiki/describe)
-    * show tables
+    * [show_tables](https://github.com/vectordb-io/vectordb/wiki/show-tables)
     * version
     * exit
     * quit
