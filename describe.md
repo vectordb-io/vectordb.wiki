@@ -50,7 +50,7 @@ message Table {
 }
 ```
 
-* 控制台命令演示
+* 控制台命令演示 discribe table
 
 ```
 (vector-cli) 127.0.0.1:38000> desc test_table_dim10
@@ -100,7 +100,7 @@ message Table {
 }
 ```
 
-* 控制台命令演示
+* 控制台命令演示 discribe partition
 
 ```
 (vector-cli) 127.0.0.1:38000> desc test_table_dim10#partition_3
@@ -120,7 +120,7 @@ message Table {
 }
 ```
 
-* 控制台命令演示
+* 控制台命令演示 discribe replica
 
 ```
 (vector-cli) 127.0.0.1:38000> desc test_table_dim10#partition_3#replica_0
