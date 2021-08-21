@@ -9,16 +9,16 @@
 
 ## 分布式
 * [元信息](https://github.com/vectordb-io/vectordb/wiki/%E5%85%83%E4%BF%A1%E6%81%AF)
-* 分片
-* 扩容
-* 缩容
-* 负载均衡
-* 数据恢复
+* [分片](https://github.com/vectordb-io/vectordb/wiki/%E5%88%86%E7%89%87)
+* [扩容](https://github.com/vectordb-io/vectordb/wiki/%E6%89%A9%E5%AE%B9)
+* [缩容](https://github.com/vectordb-io/vectordb/wiki/%E7%BC%A9%E5%AE%B9)
+* [负载均衡](https://github.com/vectordb-io/vectordb/wiki/%E8%B4%9F%E8%BD%BD%E5%9D%87%E8%A1%A1)
+* [数据恢复](https://github.com/vectordb-io/vectordb/wiki/%E6%95%B0%E6%8D%AE%E6%81%A2%E5%A4%8D)
 
 ## 引擎
 * 引擎结构
-* 插件式索引
-* 无感索引
+* [插件式索引](https://github.com/vectordb-io/vectordb/wiki/%E6%8F%92%E4%BB%B6%E5%BC%8F%E7%B4%A2%E5%BC%95)
+* [无感索引](https://github.com/vectordb-io/vectordb/wiki/%E6%97%A0%E6%84%9F%E7%B4%A2%E5%BC%95)
 * annoy索引源码分析
 
 ## 接口
