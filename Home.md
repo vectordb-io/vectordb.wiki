@@ -10,6 +10,8 @@
 ## 分布式
 * [元信息](https://github.com/vectordb-io/vectordb/wiki/%E5%85%83%E4%BF%A1%E6%81%AF)
 * 分片
+* 扩容
+* 缩容
 * 负载均衡
 * 数据恢复
 
