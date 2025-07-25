@@ -3,7 +3,7 @@
 * [概述](https://github.com/vectordb-io/vectordb/wiki/%E6%A6%82%E8%BF%B0)
 
 ## 数据流
-* [数据流](https://github.com/vectordb-io/vectordb/wiki/%E6%A6%82%E8%BF%B0)
+* [数据流](https://github.com/vectordb-io/vectordb/wiki/%E6%95%B0%E6%8D%AE%E6%B5%81)
 
 ## 整体架构
 * [单机架构](https://github.com/vectordb-io/vectordb/wiki/%E5%8D%95%E6%9C%BA%E6%9E%B6%E6%9E%84)
